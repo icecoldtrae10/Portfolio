@@ -3,7 +3,7 @@ import Reveal from "@/components/ui/Reveal";
 import SectionHeading from "@/components/ui/SectionHeading";
 
 /**
- * About Me — the two approved paragraphs, text only, by design.
+ * About Me — the three approved paragraphs, text only, by design.
  *
  * There is no profile photo on this site, so there is no image column, no
  * monogram placeholder and nothing to upload.
